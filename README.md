@@ -12,6 +12,9 @@ We Work Remotely RSS feed and tracks new ones.
     pip install requests
     python index.py
 
+## Sample output
+![Sample output](Screenshot.png)
+
 ## Notes
 - The feed may include old posts and may not cover every job on the site.
 - Data source: We Work Remotely (https://weworkremotely.com)
